@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+
+/* Top bar container */
+.top-bar {
+    width: 1440px;            /* Figma width */
+    height: 70px;             /* Figma height */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--Beige-BK, #FFFAF5);
+
+    opacity: 1;               /* Figma opacity */
+    margin: 0 auto;           /* center on screen */
+    padding: 0 40px;          /* left/right spacing */
+    box-sizing: border-box;
+    border-bottom: 1px solid #ddd;
+}
+
+/* Logo */
+.logo img {
+    height: 50px;             /* adjust based on Figma image size */
+    object-fit: contain;
+}
+
+/* Right section */
+.top-buttons {
+    display: flex;
+    align-items: center;
+    gap: 24px;                /* spacing between elements */
+}
+
+/* Button */
+.primary-btn {
+    background: #FF8A3D;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+/* Phone */
+.phone {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+.hero {
+    width: 1440px;                                   /* Figma width */
+    height: 450px;                                   /* Figma height */
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;                             /* optional but recommended */
+    gap: 20px;
+
+    padding: 40px;
+
+    background: url("https://res.cloudinary.com/da4ix6mpc/image/upload/v1764507817/empty-stomatology-orthodontist-bright-office-room-with-nobody-it_1_lkwdin.png");
+    background-size: cover;                          /* full image coverage */
+    background-position: center;                     /* center crop */
+    background-repeat: no-repeat;
+
+    backdrop-filter: blur(6px);                      /* Figma blur */
+    opacity: 1;
+
+    margin: 0 auto;                                  /* center the 1440 container */
+    box-sizing: border-box;
+
+    border-radius: 12px;                             /* optional: polished UI */
+}
+
+
+.hero-left {
+    width: 644px;                      /* Figma width */
+    height: 153px;                     /* Figma height */
+    position: relative;
+    top: 149px;                        /* Figma top position */
+    
+    padding: 24px 60px;                /* top/bottom = 24px, left/right = 60px */
+    
+    display: flex;
+    flex-direction: column;
+    gap: 20px;                         /* Figma gap between items */
+
+    background: linear-gradient(
+        90deg,
+        rgba(255, 255, 255, 0.5) 0%,
+        rgba(255, 255, 255, 0.5) 100%
+    );
+    
+    backdrop-filter: blur(15px);        /* Figma blur glass effect */
+
+    border-radius: 12px;                /* optional but common in modern UI */
+    opacity: 1;                         /* Figma opacity */
+}
+
+
+.hero-center {
+    width: 314px;          /* Figma width */
+    height: 406px;         /* Figma height */
+    
+    position: absolute;    /* to allow top/left positioning */
+    top: 44px;             /* Figma top */
+    left: 468px;           /* Figma left */
+
+    opacity: 1;            /* Figma opacity */
+    transform: rotate(-360deg); /* Figma angle */
+}
+
+.hero-center img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+.hero-right {
+    width: 30%;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.hero-right form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.hero-right {
+    width: 473px;          /* Figma width */
+    height: 450px;         /* Figma height */
+    
+    position: absolute;
+    top: 70px;             /* Figma top */
+    left: 967px;           /* Figma left */
+
+    padding: 24px 40px;    /* Figma padding */
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    background: #FFFFFF;
+    border-radius: 12px;
+    border: 1px solid #E2E2E2;
+
+    opacity: 1;
+}
+
+/* Headings */
+.hero-right h3 {
+    font-size: 22px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+.hero-right p {
+    font-size: 15px;
+    color: #555;
+    margin: 0;
+}
+
+/* Inputs */
+.hero-right input {
+    width: 100%;
+    height: 48px;
+    border-radius: 30px;
+    border: 1px solid #ddd;
+    padding: 0 18px;
+    font-size: 15px;
+    outline: none;
+}
+
+/* Captcha Row */
+.captcha-row {
+    display: flex;
+    width: 100%;
+    gap: 0;
+}
+
+.captcha-input {
+    width: 70%;
+    border-radius: 30px 0 0 30px;
+}
+
+.captcha-box {
+    width: 30%;
+    height: 48px;
+    background: #4B2E19;
+    color: #fff;
+    border-radius: 0 30px 30px 0;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+}
+
+/* Terms Checkbox */
+.agree {
+    display: flex;
+    align-items: flex-start;
+    font-size: 13px;
+    color: #444;
+    gap: 8px;
+}
+
+.agree a {
+    color: #0073ff;
+}
+
+/* Primary Button */
+.primary-btn {
+    width: 100%;
+    height: 50px;
+    background: linear-gradient(90deg, #FFA843, #FB7B2A);
+    color: #fff;
+
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.agree {
+    font-size: 14px;
+}
